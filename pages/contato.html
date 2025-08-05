@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+    <title>Fale Comigo</title>
+    <link rel="stylesheet" href="../CSS/styleContato.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="buttom-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+          </svg>
+    </div>
+    <header id="navBar">
+        <div class="container">
+            <a href="./index.html"><h1> <img src="../img/Logo.jpg" alt="Sua logo aqui" id="logo">- Personal Trainer</h1></a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#quem-sou-eu">Quem Sou Eu</a></li>
+                    <li><a href="../index.html#servicos">Serviços</a></li>
+                    <li><a href="../index.html#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Fale Comigo</h2>
+            <p>Pronto(a) para começar sua transformação? Preencha os dados abaixo e me envie uma mensagem via WhatsApp!</p>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> **E-mail:** <a href="[email do contratante]">personal_personal@gmail.com</a></p>
+                <p><i class="fab fa-instagram"></i> **Instagram:** <a href="[Rede social do contratante]" target="_blank">@personal_personal.personal</a></p>
+                <p><i class="fab fa-tiktok"></i> **TikTok:** <a href="[Rede social do contratante]" target="_blank">@personal_personal.personal</a></p>
+            </div>
+            <div class="whatsapp-form-container">
+                <h3>Envie Sua Mensagem para o WhatsApp</h3>
+                <input type="text" id="whatsapp-nome" placeholder="Seu Nome Completo" required>
+                <input type="email" id="whatsapp-email" placeholder="Seu E-mail" required>
+                <input type="tel" id="whatsapp-telefone" placeholder="Seu Telefone (Ex: 99 99999-9999)" pattern="[0-9]{2} [0-9]{5}-[0-9]{4}" title="Formato: 99 99999-9999" required>
+                <input type="number" id="whatsapp-peso" placeholder="Seu Peso (kg)" step="0.1" min="20">
+                <input type="number" id="whatsapp-altura" placeholder="Sua Altura (cm)" step="1" min="50">
+                <textarea id="whatsapp-objetivo" placeholder="Qual o seu principal objetivo? (Ex: Emagrecer, Ganhar massa, Melhorar condicionamento)" rows="3" required></textarea>
+                <textarea id="whatsapp-mensagem-extra" placeholder="Alguma observação adicional? (Opcional)" rows="3"></textarea>
+                <button id="send-whatsapp" class="btn-primary"><i class="fab fa-whatsapp"></i> Enviar via WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy;2025 Ivan Gusmão</p>
+        </div>
+    </footer>
+
+    <script src="../SRC/script.js"></script>  
+</body>
+</html>

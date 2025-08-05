@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <title>Personal Trainer: Sua Jornada Começa Aqui!</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="buttom-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+          </svg>
+    </div>
+    <header id="navBar">
+        <div class="container">
+            <a href="./index.html"><h1> <img src="./img/Logo.jpg" alt="Sua logo aqui" id="logo">- Personal Trainer</h1></a>
+            <nav>
+                <ul class="navButtom">
+                    <li><a href="#quem-sou-eu">Quem Sou Eu</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="./pages/contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Sua Jornada para uma Vida Mais Ativa Começa Aqui!</h2>
+                <p>Olá! Sou [Nome do personal], sua personal trainer dedicada a ajudar você a alcançar seus objetivos de saúde e boa forma.</p>
+                <a href="./pages/contato.html" class="btn-primary">Agende Sua Consulta Gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="quem-sou-eu" class="about">
+        <div class="container">
+            <h2>Quem Sou Eu</h2>
+            <div class="about-content">
+                <img src="./img/personal.jpg" alt="Foto do profissional" class="profile-pic">
+                <div>
+                    <p>Com 6 anos de experiência na área de educação física, sou apaixonada por transformar vidas através do movimento. Minha metodologia se baseia em uma abordagem holística, considerando não apenas o exercício físico, mas também seus hábitos, sua rotina e suas necessidades individuais. Sou <strong>[mencione 2-3 qualificações ou especializações, ex: especialista em emagrecimento, pós-graduada em treinamento funcional, certificada em nutrição esportiva]</strong>.</p>
+                    <p>Meu compromisso é com o seu sucesso e bem-estar, oferecendo suporte contínuo e planos de treino que se encaixam perfeitamente na sua vida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2>Meus Serviços</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <i class="fas fa-desktop"></i>
+                    <h3>Consultoria online</h3>
+                    <p>Acompanhamento online com prescrição de treino de acordo com o perfil de cada aluno.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Treinamento Personalizado</h3>
+                    <p>Planos de treino sob medida para seus objetivos, seja emagrecimento, ganho de massa muscular, melhora da performance ou saúde geral.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Consultoria Fitness</h3>
+                    <p>Análise completa de seu estilo de vida e histórico para criar um plano de ação eficaz e sustentável.</p>
+                </div>
+                <!--<div class="service-item">
+                    <i class="fas fa-apple-alt"></i>
+                    <h3>Orientação Nutricional</h3>
+                    <p>Dicas e orientações para uma alimentação saudável que complemente seus treinos e otimize seus resultados.</p>
+                </div>-->
+                <div class="service-item">
+                    <i class="fas fa-users"></i>
+                    <h3>Treinamento para Grupos</h3>
+                    <p>Opção de treinos dinâmicos e motivadores para pequenos grupos, ideal para amigos ou família.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials">
+        <div class="container">
+            <h2>O Que Dizem Meus Alunos</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial-item">
+                    <p>"[Nome do personal] me ajudou a perder X kg e a me sentir mais disposta do que nunca! Os treinos são desafiadores, mas super divertidos."</p>
+                    <span>- [Nome do Cliente 1]</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Sempre tive dificuldade em manter a consistência nos treinos, mas com a orientação de [Seu Nome], finalmente consegui criar uma rotina e ver resultados reais."</p>
+                    <span>- [Nome do Cliente 2]</span>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Profissionalismo e dedicação! [Seu Nome] realmente se importa com o meu progresso e me motiva a cada sessão."</p>
+                    <span>- [Nome do Cliente 3]</span>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2>Galeria</h2>
+            <div class="image-grid">
+                <img src="./img/Gallery_01.jpg" alt="Homem jovem fazendo bíceps com dumbbell">
+                <img src="./img/Gallery_02.jpg" alt="Homem acima da meia idade forte e tonificado">
+                <img src="./img/Gallery_03.jpg" alt="Exercício para dorsal chamado cerrote">
+                <img src="./img/Gallery_04.jpg" alt="Exercício com corda">
+                <img src="./img/Gallery_05.jpg" alt="Treino em grupo" srcset="">
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="container">
+            <p>&copy;2025 Ivan Gusmão</p>
+        </div>
+    </footer>
+
+    <script src="./SRC/script.js"></script>
+</body>
+</html>
